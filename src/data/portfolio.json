@@ -1,0 +1,58 @@
+{
+  "artists": [
+    {
+      "name": "Ivonne",
+      "handle": "@vonntattoos",
+      "instagramUrl": "https://instagram.com/vonntattoos"
+    },
+    {
+      "name": "Rob",
+      "handle": "@rawb_tattoos",
+      "instagramUrl": "https://instagram.com/rawb_tattoos"
+    }
+  ],
+  "artwork": [
+    {
+      "id": "ivonne-001",
+      "artistName": "Ivonne",
+      "artistHandle": "@vonntattoos",
+      "imageUrl": "/images/portfolio/ivonne-001.jpg",
+      "altText": "Black and grey floral sleeve by Ivonne"
+    },
+    {
+      "id": "ivonne-002",
+      "artistName": "Ivonne",
+      "artistHandle": "@vonntattoos",
+      "imageUrl": "/images/portfolio/ivonne-002.jpg",
+      "altText": "Fine line butterfly on forearm by Ivonne"
+    },
+    {
+      "id": "ivonne-003",
+      "artistName": "Ivonne",
+      "artistHandle": "@vonntattoos",
+      "imageUrl": "/images/portfolio/ivonne-003.jpg",
+      "altText": "Geometric mandala back piece by Ivonne"
+    },
+    {
+      "id": "rob-001",
+      "artistName": "Rob",
+      "artistHandle": "@rawb_tattoos",
+      "imageUrl": "/images/portfolio/rob-001.jpg",
+      "altText": "Traditional Japanese dragon on upper arm by Rob"
+    },
+    {
+      "id": "rob-002",
+      "artistName": "Rob",
+      "artistHandle": "@rawb_tattoos",
+      "imageUrl": "/images/portfolio/rob-002.jpg",
+      "altText": "Neo-traditional rose with skull by Rob"
+    },
+    {
+      "id": "rob-003",
+      "artistName": "Rob",
+      "artistHandle": "@rawb_tattoos",
+      "imageUrl": "/images/portfolio/rob-003.jpg",
+      "altText": "Blackwork tribal half-sleeve by Rob"
+    }
+  ]
+}

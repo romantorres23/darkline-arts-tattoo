@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1.125rem);
+    @apply bg-primary-bg text-gray-100 font-body antialiased;
+  }
+}
