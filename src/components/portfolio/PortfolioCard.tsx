@@ -8,7 +8,7 @@ export function PortfolioCard({ item }: PortfolioCardProps) {
   return (
     <article className="bg-charcoal rounded-lg overflow-hidden">
       <img
-        src={item.imageUrl}
+        src={`${import.meta.env.BASE_URL}${item.imageUrl}`}
         alt={item.altText}
         className="w-full aspect-square object-cover"
         loading="lazy"
