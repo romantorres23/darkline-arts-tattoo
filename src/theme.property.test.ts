@@ -25,23 +25,12 @@ function contrastRatio(hex1: string, hex2: string): number {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-// Color palette from tailwind.config.js
-const palette = {
-  'primary-bg': '#0F0F11',
-  'secondary-bg': '#000000',
-  charcoal: '#1A1A1D',
-  'charcoal-light': '#2C2C2E',
-  gold: '#D4AF37',
-  crimson: '#DC143C',
-};
+// Color palette from tailwind.config.js (values used in bodyTextPairs/largeTextPairs below)
+// primary-bg: #0F0F11, secondary-bg: #000000, charcoal: #1A1A1D,
+// charcoal-light: #2C2C2E, gold: #D4AF37, crimson: #DC143C
 
 // Text colors used in the site
-const textColors = {
-  white: '#FFFFFF',
-  'gray-100': '#F3F4F6',
-  'gray-300': '#D1D5DB',
-  'gray-400': '#9CA3AF',
-};
+// white: #FFFFFF, gray-100: #F3F4F6, gray-300: #D1D5DB, gray-400: #9CA3AF
 
 // Body text pairs require 4.5:1 contrast ratio
 const bodyTextPairs: { text: string; textHex: string; bg: string; bgHex: string }[] = [

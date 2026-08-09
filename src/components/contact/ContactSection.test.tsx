@@ -68,7 +68,7 @@ describe('ContactSection', () => {
 
   describe('successful submission', () => {
     it('shows "Message Sent!" confirmation on successful submission', async () => {
-      vi.spyOn(global, 'fetch').mockResolvedValueOnce({
+      vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce({
         ok: true,
         json: async () => ({ success: true }),
       } as Response);
@@ -104,7 +104,7 @@ describe('ContactSection', () => {
 
   describe('failed submission', () => {
     it('shows error message with "Try Again" button on failed submission', async () => {
-      vi.spyOn(global, 'fetch').mockRejectedValueOnce(new Error('Network error'));
+      vi.spyOn(globalThis, 'fetch').mockRejectedValueOnce(new Error('Network error'));
 
       render(<ContactSection />);
 
@@ -136,7 +136,7 @@ describe('ContactSection', () => {
     });
 
     it('preserves form data after failed submission', async () => {
-      vi.spyOn(global, 'fetch').mockRejectedValueOnce(new Error('Network error'));
+      vi.spyOn(globalThis, 'fetch').mockRejectedValueOnce(new Error('Network error'));
 
       render(<ContactSection />);
 
