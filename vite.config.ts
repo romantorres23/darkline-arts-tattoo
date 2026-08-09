@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/darkline-arts-tattoo-site/',
+  base: '/darkline-arts-tattoo/',
   build: {
     outDir: 'dist',
     assetsInlineLimit: 4096,
