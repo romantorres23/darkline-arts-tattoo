@@ -32,9 +32,9 @@ function HeroSection() {
         <div className="max-w-2xl">
           {/* Main heading */}
           <h1 className="text-white leading-[0.85]">
-            <span className="block font-display text-6xl md:text-8xl lg:text-9xl tracking-[0.08em] scale-y-[1.3] origin-bottom">DARKLINE</span>
+            <span className="block font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl whitespace-nowrap tracking-[0.08em] scale-y-[1.3] origin-bottom">DARKLINE ARTS</span>
             <span className="block font-display-light font-normal text-2xl md:text-4xl lg:text-5xl tracking-[0.5em] text-gray-300 scale-x-[0.75] scale-y-[1.1] origin-left">
-              ARTS TATTOO
+              TATTOO
             </span>
           </h1>
 
