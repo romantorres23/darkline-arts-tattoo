@@ -6,8 +6,8 @@ describe('HeroSection', () => {
   it('renders the studio name heading', () => {
     render(<HeroSection />);
     const heading = screen.getByRole('heading', { level: 1 });
-    expect(heading).toHaveTextContent('DARKLINE');
-    expect(heading).toHaveTextContent('ARTS TATTOO');
+    expect(heading).toHaveTextContent('DARKLINE ARTS');
+    expect(heading).toHaveTextContent('TATTOO');
   });
 
   it('displays Private Studio text', () => {
