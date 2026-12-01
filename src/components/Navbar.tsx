@@ -19,6 +19,15 @@ export function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [isMenuOpen]);
+
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
     e.preventDefault();
     const element = document.getElementById(sectionId);
@@ -29,9 +38,10 @@ export function Navbar() {
   };
 
   return (
+    <>
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-primary-bg/95 backdrop-blur-sm' : 'bg-transparent'
+        scrolled ? 'bg-black lg:bg-primary-bg/95 lg:backdrop-blur-sm' : 'bg-black lg:bg-transparent'
       }`}
       role="navigation"
       aria-label="Main navigation"
@@ -86,7 +96,7 @@ export function Navbar() {
           >
             <span
               className={`block h-[2px] w-6 bg-white rounded transition-transform duration-300 ${
-                isMenuOpen ? 'translate-y-[5px] rotate-45' : ''
+                isMenuOpen ? 'translate-y-2 rotate-45' : ''
               }`}
             />
             <span
@@ -96,14 +106,15 @@ export function Navbar() {
             />
             <span
               className={`block h-[2px] w-6 bg-white rounded transition-transform duration-300 ${
-                isMenuOpen ? '-translate-y-[5px] -rotate-45' : ''
+                isMenuOpen ? '-translate-y-2 -rotate-45' : ''
               }`}
             />
           </button>
         </div>
       </div>
+    </nav>
 
-      {/* Mobile menu */}
+      {/* Mobile menu (outside <nav>: backdrop-filter on nav would trap this fixed element) */}
       <div
         id="mobile-menu"
         className={`lg:hidden fixed inset-0 top-[72px] bg-primary-bg/98 backdrop-blur-md z-40 flex flex-col items-center justify-center transition-all duration-300 ${
@@ -136,7 +147,7 @@ export function Navbar() {
           </li>
         </ul>
       </div>
-    </nav>
+    </>
   );
 }
 
